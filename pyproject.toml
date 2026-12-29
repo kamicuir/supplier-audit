@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "supplier-audit"
+version = "0.1.0"
+description = "Explainable red-flag audit for Chinese suppliers: factory-vs-trading judgement, risk score, English report, Chinese verification questions."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["supplier-verification", "china", "1688", "alibaba", "sourcing", "due-diligence"]
+dependencies = []
+
+[project.scripts]
+supplier-audit = "supplier_audit.cli:main"
+
+[tool.setuptools]
+packages = ["supplier_audit"]
